@@ -1,0 +1,33 @@
+﻿destination,jobtype,n
+Faculty title,RA or predoc,477
+Faculty title,Teaching assistant,403
+Faculty title,Internship,212
+Faculty title,Research position,182
+Faculty title,"Analysis, data or technology",118
+Faculty title,Consulting,107
+Faculty title,Other employment,95
+Faculty title,Economist,37
+Other destinations,RA or predoc,344
+Other destinations,Teaching assistant,259
+Other destinations,Internship,146
+Other destinations,Research position,120
+Other destinations,"Analysis, data or technology",104
+Other destinations,Consulting,71
+Other destinations,Economist,57
+Other destinations,Other employment,55
+Postdoc,RA or predoc,413
+Postdoc,Teaching assistant,294
+Postdoc,Research position,153
+Postdoc,Internship,138
+Postdoc,"Analysis, data or technology",98
+Postdoc,Other employment,90
+Postdoc,Consulting,89
+Postdoc,Economist,25
+Private sector,RA or predoc,183
+Private sector,Teaching assistant,150
+Private sector,Internship,119
+Private sector,Research position,61
+Private sector,"Analysis, data or technology",56
+Private sector,Consulting,43
+Private sector,Other employment,27
+Private sector,Economist,19

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Economics PhD placements · 2022–2026</title>
+<meta name="description" content="Explore 5,939 documented first jobs from 259 US and Canadian economics and related PhD programs, with a bilingual directory, reports and open aggregate data.">
+<meta property="og:title" content="Where do economics PhDs go? · 2022–2026">
+<meta property="og:description" content="5,939 first jobs across 259 doctoral programs. Explore the US and Canadian placement study in English or Chinese.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://humphreycui.github.io/econ-phd-placements/">
+<meta property="og:image" content="https://humphreycui.github.io/econ-phd-placements/docs/preview-en.png">
+<style>@@CSS@@</style>
+</head>
+<body>
+<header>
+ <div class="frame top">
+  <a class="brand" href="#overview"><svg width="36" height="28" viewBox="0 0 36 28" fill="none" aria-hidden="true"><path d="M2 25V14 M10 25V9 M18 25V16 M26 25V5" stroke="#14756d" stroke-width="4"/><circle cx="32" cy="3" r="2.5" fill="#bf6232"/></svg><span data-en="Economics PhD placements" data-zh="经济学博士就业去向"></span></a>
+  <nav><a href="#trends" data-en="First jobs" data-zh="首职分析"></a><a href="#directory" data-en="Programs" data-zh="项目目录"></a><a href="#files" data-en="Downloads" data-zh="资料下载"></a></nav>
+  <div class="lang" role="group" aria-label="Language / 语言"><button id="en" lang="en">EN</button><button id="zh" lang="zh-CN">中文</button></div>
+ </div>
+</header>
+<main class="frame" id="overview">
+ <section class="lead">
+  <div>
+   <div class="kicker" data-en="United States &amp; Canada　 /　2022–2026 cohorts" data-zh="美国与加拿大　 /　2022–2026 届"></div>
+   <div class="prelim" data-en="2026 preliminary" data-zh="2026 届数据仍不完整"></div>
+   <h1 data-en="Where do economics PhDs go?" data-zh="经济学博士毕业后去了哪里？"></h1>
+   <p data-en="Explore first jobs worldwide for graduates of economics, agricultural and resource economics, applied economics and selected interdisciplinary programs." data-zh="了解经济学、农业与资源经济学、应用经济学和部分交叉学科博士毕业生在全球的首职去向。"></p>
+  </div>
+  <a class="cta" id="read" href="reports/en/brief.pdf"><span data-en="Read the brief" data-zh="阅读七页简报"></span><span aria-hidden="true"> ↗</span></a>
+ </section>
+ <div id="stats"></div>
+ <section id="trends">
+  <div class="row">
+   <div><div class="over" data-en="01  /  First positions" data-zh="01  /  首职分析"></div><h2 data-en="How the mix changed" data-zh="各届的首职构成如何变化？"></h2></div>
+   <label><span data-en="Sample" data-zh="比较范围"></span><select id="sample"></select></label>
+  </div>
+  <div class="plotbox">
+   <div><div class="legend" id="legend"></div><div id="plot"></div></div>
+   <div class="yread"><div class="yearbuttons" id="yearbuttons"></div><div id="detail" aria-live="polite"></div></div>
+  </div>
+  <p class="muted" id="trend-note"></p>
+  <details id="numbers"><summary data-en="Show all five years as a table" data-zh="用表格查看五届记录"></summary><div class="scroll" id="trendtable"></div></details>
+ </section>
+ <section id="same">
+  <div class="over" data-en="02  /  Same campus, same year" data-zh="02  /  同校同届"></div>
+  <div class="duo"><div><h2 data-en="Do applied programs differ?" data-zh="应用经济学博士的去向有何不同？"></h2><p id="matchtext"></p><p class="muted" data-en="Each matched university and year has equal weight. This describes disclosed jobs. It cannot isolate the effect of a degree." data-zh="每个学校与届别组合等权。这是已披露去向的差异，无法单独识别学位选择的因果影响。"></p></div>
+   <div class="scroll" id="pairtable"></div></div>
+ </section>
+ <section id="industry">
+  <div class="over" data-en="03  /  Private sector" data-zh="03  /  企业就业"></div>
+  <h2 data-en="Which industries and employers appear most often?" data-zh="哪些行业与雇主更常见？"></h2>
+  <div class="duo"><div><div id="industrybars"></div><p class="muted" id="employnote"></p></div><div class="scroll" id="employers"></div></div>
+ </section>
+ <section id="directory">
+  <div class="over" data-en="04  /  Program coverage" data-zh="04  /  项目覆盖情况"></div>
+  <div class="row"><h2 data-en="Find a program" data-zh="查找项目"></h2><button class="textbtn" id="csv" data-en="Export filtered CSV ↓" data-zh="导出筛选结果 CSV ↓"></button></div>
+  <p class="muted" id="benchmark"></p>
+  <p class="muted" data-en="A dot means at least one placement was observed. A dash can mean no disclosure or no graduates. No individual or institution-level job breakdown is shown." data-zh="圆点表示至少有一条去向。横线可能代表缺少披露或当届没有毕业生。这里不展示个人或逐校的职位明细。"></p>
+  <div class="filters">
+   <label><span data-en="University or program" data-zh="毕业学校或项目"></span><input id="search" type="search" autocomplete="off" placeholder="Search"></label>
+   <label><span data-en="PhD country" data-zh="博士授予国"></span><select id="country"></select></label>
+   <label><span data-en="Field" data-zh="项目类别"></span><select id="field"></select></label>
+   <label><span data-en="Coverage" data-zh="覆盖情况"></span><select id="missing"></select></label>
+   <button id="clear" class="textbtn" data-en="Reset" data-zh="重置"></button>
+  </div>
+  <div class="scroll"><table class="directory"><thead id="dirhead"></thead><tbody id="dirrows"></tbody></table></div>
+  <div class="pager"><span id="nresults" role="status"></span><div><button id="prev" data-en="← Previous" data-zh="← 上一页"></button><button id="next" data-en="Next →" data-zh="下一页 →"></button></div></div>
+ </section>
+ <section id="files">
+  <div class="over" data-en="05  /  Open materials" data-zh="05  /  公开资料"></div>
+  <h2 data-en="Read, compare and reuse" data-zh="阅读、比较与复现"></h2>
+  <p class="muted" data-en="The English and Chinese reports describe one sample. Both use the same 15 aggregate tables. No personal profiles, CVs or individual publication histories are distributed." data-zh="中英文报告使用相同的 15 张汇总表，两套数字不能相加。公开版不分发个人档案、简历或逐人发表记录。"></p>
+  <div class="downloads">
+   <div lang="en"><h3>English</h3><a href="reports/en/brief.pdf">Research brief · PDF ↗</a><a href="reports/en/brief.html">Web report · HTML ↗</a><a href="reports/en/placements.xlsx" download>Workbook · Excel ↓</a></div>
+   <div lang="zh-CN"><h3>简体中文</h3><a href="reports/zh-CN/brief.pdf">研究简报 · PDF ↗</a><a href="reports/zh-CN/brief.html">网页版简报 · HTML ↗</a><a href="reports/zh-CN/placements.xlsx" download>汇总工作簿 · Excel ↓</a></div>
+   <div><h3 data-en="Data &amp; methods" data-zh="数据与方法"></h3><a href="data/placements.sqlite" download data-en="Database · SQLite ↓" data-zh="汇总数据库 · SQLite ↓"></a><a href="data/all-tables.zip" download data-en="15 CSV tables · ZIP ↓" data-zh="15 张 CSV 汇总表 · ZIP ↓"></a><a href="docs/DICTIONARY.md" data-en="Data dictionary ↗" data-zh="双语数据字典 ↗"></a></div>
+  </div>
+ </section>
+ <footer><div data-en="Edition 4   /   Snapshot of 17 December 2026" data-zh="第四版公开汇总　/　研究截点为 2026 年 12 月 17 日"></div><a href="README.md" id="project-link" data-en="Project" data-zh="项目说明"></a><a href="docs/METHODS.md" data-en="Methods" data-zh="研究方法"></a><a href="docs/SOURCES.md" data-en="Sources" data-zh="来源"></a><a href="docs/PRIVACY.md" data-en="Privacy and corrections" data-zh="隐私与更正"></a><a href="#overview" data-en="Top ↑" data-zh="返回顶部 ↑"></a></footer>
+</main>
+<noscript><p>Open <a href="reports/en/brief.html">the brief</a> or <a href="reports/zh-CN/brief.html">中文简报</a>. The interactive charts need JavaScript.</p></noscript>
+<script type="application/json" id="study">@@DATA@@</script>
+<script>@@JS@@</script>
+</body></html>

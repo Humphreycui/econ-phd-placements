@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the study and edition. See docs/SOURCES.md for upstream attribution."
+title: "Economics PhD placements in the United States and Canada, 2022–2026"
+type: dataset
+authors:
+  - name: "Economics PhD Placements contributors"
+version: "4.0.0"
+date-released: "2026-12-18"
+repository-code: "https://github.com/Humphreycui/econ-phd-placements"
+url: "https://github.com/Humphreycui/econ-phd-placements/releases/tag/v4.0.0"
+abstract: "Aggregate statistics on documented first jobs worldwide for 5,939 placements from 259 US and Canadian doctoral programs. Includes bilingual reports, statistical tables and an offline explorer."
+keywords:
+  - economics
+  - labor market
+  - doctoral education
+  - agricultural economics
+  - placements

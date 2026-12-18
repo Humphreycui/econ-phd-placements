@@ -1,0 +1,29 @@
+name: "Aggregate correction / 汇总更正"
+description: "Flag an aggregate, translation or software issue. No personal information. 只提交汇总、翻译或软件问题。"
+title: "[Correction] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This discussion is public. Do not share personal records, CVs, profile links or screenshots containing names. If you found a data exposure, use the private report link in SECURITY.md.
+        这里是公开讨论区。请勿填写姓名、简历、个人主页或含个人信息的截图。如发现意外披露，请使用 SECURITY.md 中的私下报告链接。
+  - type: input
+    id: version
+    attributes:
+      label: "Edition or commit / 版本"
+      placeholder: "4.0.0"
+    validations:
+      required: true
+  - type: input
+    id: section
+    attributes:
+      label: "Table, column, report page or feature / 表名、字段、页码或功能"
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: "What should change and why? / 更正内容及原因"
+      description: "Use aggregate figures or a fictional example. 请使用汇总数字或虚构例子。"
+    validations:
+      required: true

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "Report a potential data exposure privately / 私下报告疑似数据泄露"
+    url: "https://github.com/Humphreycui/econ-phd-placements/security/advisories/new"
+    about: "For a security or privacy vulnerability only. 请勿把个人信息贴在公开问题区。"
+  - name: "Privacy and correction procedures / 隐私与更正说明"
+    url: "https://github.com/Humphreycui/econ-phd-placements/blob/main/docs/PRIVACY.md"
+    about: "See how to report corrections while protecting personal information. 查看反馈流程。"
